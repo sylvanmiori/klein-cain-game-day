@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T11:27:04.965Z",
-  "snapshot_date": "2026-12-04",
+  "scraped_at": "2026-12-06T13:50:52.536Z",
+  "snapshot_date": "2026-12-06",
   "source": "Perfect Game",
   "source_url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=69753&orgteamid=297202&Year=2027",
   "team": {
@@ -356,7 +356,7 @@
           "date": "2026-09-26",
           "time": null,
           "opponent": "TSB",
-          "opponent_record": "4-14-0",
+          "opponent_record": "4-16-0",
           "opponent_url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=83829&orgteamid=313350&team=1181719&year=2027",
           "home_away": "@",
           "pool": "A",
