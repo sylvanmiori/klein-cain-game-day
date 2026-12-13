@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-11T11:56:04.922Z",
-  "snapshot_date": "2026-12-11",
+  "scraped_at": "2026-12-13T19:23:45.764Z",
+  "snapshot_date": "2026-12-13",
   "source": "Perfect Game",
   "source_url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=69753&orgteamid=297202&Year=2027",
   "team": {
@@ -356,7 +356,7 @@
           "date": "2026-09-26",
           "time": null,
           "opponent": "TSB",
-          "opponent_record": "4-17-0",
+          "opponent_record": "5-19-0",
           "opponent_url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=83829&orgteamid=313350&team=1181719&year=2027",
           "home_away": "@",
           "pool": "A",
@@ -372,7 +372,7 @@
           "date": "2026-09-26",
           "time": null,
           "opponent": "15U OFFSEASON BASEBALL - WILLIAMS",
-          "opponent_record": "9-9-0",
+          "opponent_record": "9-11-0",
           "opponent_url": "https://www.perfectgame.org/PGBA/Team/default.aspx?orgid=35176&orgteamid=306313&team=1164660&year=2027",
           "home_away": "vs",
           "pool": "A",
